@@ -1,1 +1,0 @@
-takanorip blog posts
